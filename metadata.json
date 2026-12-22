@@ -1,0 +1,6 @@
+{
+  "name": "DEAD CITY: LAST SURVIVOR",
+  "description": "Мобильный Top-Down Zombie Shooter / Survival / Roguelike с видом сверху и сенсорным управлением.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
